@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/7c65bc74-8a8b-470f-bf56-95a05ca7b040>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 732cbe87-257f-470f-8905-be8a11b952ad
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 732cbe87-257f-470f-8905-be8a11b952ad
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 37d3d1ca-a6bd-48c7-a9b2-ba2100a7b5d7
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/37d3d1ca-a6bd-48c7-a9b2-ba2100a7b5d7>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 02eaef45-b65b-4a92-a4b7-fd11a18893cb
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    label: false
+    material: false
+    readRange: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - label: Exit
+      material: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      readRange: !<float> 1500.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input string label = "Exit" {"hint":"Text on the sign. It must match a WayTrace destination."}'
+    - '// @input Asset.Material material {"hint":"Two-sided unlit material, cloned for each colour"}'
+    - '// @input float readRange = 1500 {"hint":"Farthest distance (cm) at which the sign can be read"}'

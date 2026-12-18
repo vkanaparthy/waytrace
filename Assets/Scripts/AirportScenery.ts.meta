@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/c002888f-2350-44a9-884f-1a7831202de8>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> a5e95e78-9de0-4c37-a061-b7793dc537e9
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> a5e95e78-9de0-4c37-a061-b7793dc537e9
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 6abd24a8-e1eb-4948-aba6-a7aab4d100d5
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/6abd24a8-e1eb-4948-aba6-a7aab4d100d5>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: b909d28e-1f30-484f-836d-56f9ad228563
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    material: false
+    shops: false
+    windowView: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - material: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      windowView: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      shops: !<reference.Material> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input Asset.Material material {"hint":"Two-sided unlit material, cloned for each colour"}'
+    - '// @input Asset.Material windowView {"hint":"Textured material: airfield seen through the windows"}'
+    - '// @input Asset.Material shops {"hint":"Textured material: shopfronts"}'

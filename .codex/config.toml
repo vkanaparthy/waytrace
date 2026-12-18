@@ -1,0 +1,6 @@
+# BEGIN Lens Studio managed Codex block
+[mcp_servers.lens-studio]
+url = "http://localhost:50040/mcp"
+http_headers = { Authorization = "Bearer IQOnRXaRL2_Cgfd64_mVamTphi6IAYSt2u80Cp2exEkZ1U5orR6YSvPK2n9kVuQl" }
+default_tools_approval_mode = "approve"
+# END Lens Studio managed Codex block

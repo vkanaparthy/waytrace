@@ -1,0 +1,66 @@
+- !<AssetImportMetadata/eab8fb5f-b43e-492f-85ff-782a15426528>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> fbe0a664-dcf4-4903-956d-e598577984a4
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> fbe0a664-dcf4-4903-956d-e598577984a4
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 1809c9c7-fd12-4b71-af31-80f60e39ec45
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/1809c9c7-fd12-4b71-af31-80f60e39ec45>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 0c7dcd41-80c9-48ed-aec9-f993f3eef6db
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    breadcrumbSpacing: false
+    camera: false
+    eyeHeight: false
+    hud: false
+    material: false
+    maxBreadcrumbs: false
+    signsRoot: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - camera: !<reference.Camera> 00000000-0000-0000-0000-000000000000
+      signsRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      hud: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      material: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      eyeHeight: !<float> 145.000000
+      breadcrumbSpacing: 1.500000
+      maxBreadcrumbs: 60
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input Component.Camera camera {"hint":"SPECS camera, tracked in 6DoF"}'
+    - '// @input SceneObject signsRoot {"hint":"Parent of the SignTarget objects"}'
+    - // @input AssignableType_1 hud
+    - '// @input Asset.Material material {"hint":"Two-sided unlit material, cloned for each colour"}'
+    - '// @input float eyeHeight = 145 {"hint":"Assumed eye height (cm), used until the real floor is detected"}'
+    - '// @input float breadcrumbSpacing = 150 {"hint":"Horizontal distance (cm) between breadcrumbs"}'
+    - // @input int maxBreadcrumbs = 60
+    - '// @input int signMatchThreshold = 2 {"hint":"Consecutive OCR reads required before locking onto a sign"}'
