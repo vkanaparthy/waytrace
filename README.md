@@ -11,7 +11,7 @@ Built for **[Learn AR with SPECS](https://learn-specs.devpost.com/)**.
 ![Tests](https://img.shields.io/badge/LEAF%20Tests-Passing-success)
 
 ## Demo Video
-> **[Watch the WayTrace v2.0.0 Demo on YouTube (Coming Soon)](https://www.youtube.com/shorts/pw-tFeu9_aw)**  
+> **[Watch the WayTrace v2.0.0 Demo on YouTube](https://www.youtube.com/shorts/pw-tFeu9_aw)**  
 > *Walkthrough in Lens Studio Preview (SPECS 27): forward signage matching, `WorldQueryModule` floor chevron, saved landmark pins, out-of-view turn cues, and `RETURN` mode traversal.*
 
 ---
